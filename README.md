@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm **snrmikke**
+This is snrmikke
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Vue.js+%7C+JavaScript+%7C+TypeScript;Building+Amazing+Web+Experiences;Always+Learning+New+Technologies" alt="Typing SVG" />
